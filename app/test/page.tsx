@@ -9,7 +9,7 @@ export default function AdvancedNumericalAssessment() {
     const [questions, setQuestions] = useState<TestQuestion[]>(testsRepository.test1);
 
     // Core Evaluation States
-    const [timeLeft, setTimeLeft] = useState<number>(600); // 5 minutes per test
+    const [timeLeft, setTimeLeft] = useState<number>(2400); // 
     const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
     const [timeExpired, setTimeExpired] = useState<boolean>(false);
     const [answers, setAnswers] = useState<Record<string, string>>({});
