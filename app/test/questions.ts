@@ -1,75 +1,75 @@
 export const questionsData = [
   {
     id: "q1",
-    topic: "Currency & Compound Operations",
-    text: "A multi-national retailer moves €150,000 to a UK subsidiary at an exchange rate of £1 = €1.20. One month later, the UK team returns the remaining cash after spending exactly £25,000. If the new exchange rate is £1 = €1.25, how many Euros does the parent company receive back?",
+    topic: "Bernoulli & Continuity",
+    text: "Water (ρ = 1000 kg/m³) flows steadily through a horizontal venturi that narrows from 100 mm to 50 mm diameter. The upstream velocity is 2 m/s. Assuming incompressible, inviscid flow, what is the pressure drop between the inlet and the throat?",
     options: [
-      { val: "A", label: "€125,000" },
-      { val: "B", label: "€131,250" },
-      { val: "C", label: "€156,250" },
-      { val: "D", label: "€120,000" }
+      { val: "A", label: "6 kPa" },
+      { val: "B", label: "30 kPa" },
+      { val: "C", label: "32 kPa" },
+      { val: "D", label: "60 kPa" }
     ],
     correctAnswer: "B",
-    explanation: "Initial conversion: €150,000 / 1.20 = £125,000. Remaining balance after spending: £125,000 - £25,000 = £100,000. Re-conversion back to Euros at new rate: £100,000 × 1.25 = €125,000."
+    explanation: "Continuity: V2 = V1 × (D1/D2)² = 2 × 4 = 8 m/s. Bernoulli (horizontal): p1 - p2 = ½ρ(V2² - V1²) = 0.5 × 1000 × (64 - 4) = 30,000 Pa = 30 kPa."
   },
   {
     id: "q2",
-    topic: "Multi-Column Grid Allocation",
-    text: "Review the quarterly divisional operating costs below (£ in thousands). If Division B targets a 15% flat cost reduction across Q3 based on its Q2 baseline, what is its maximum allowable operating cost for Q3?",
+    topic: "Darcy-Weisbach Head Loss",
+    text: "Review the pipe data below. Using a Darcy friction factor of 0.02 and g = 9.81 m/s², what is the frictional head loss in Pipe B?",
     table: {
-      headers: ["Division", "Q1 Cost (£k)", "Q2 Cost (£k)"],
+      headers: ["Pipe", "Diameter (mm)", "Length (m)", "Mean Velocity (m/s)"],
       rows: [
-        ["Division A", "450", "480"],
-        ["Division B", "620", "580"],
-        ["Division C", "310", "340"]
+        ["Pipe A", "80", "40", "1.5"],
+        ["Pipe B", "100", "50", "2.0"],
+        ["Pipe C", "150", "60", "2.5"]
       ]
     },
     options: [
-      { val: "A", label: "£493,000" },
-      { val: "B", label: "£527,000" },
-      { val: "C", label: "£408,000" },
-      { val: "D", label: "£510,000" }
+      { val: "A", label: "0.51 m" },
+      { val: "B", label: "4.08 m" },
+      { val: "C", label: "2.04 m" },
+      { val: "D", label: "20.0 m" }
     ],
-    correctAnswer: "A",
-    explanation: "Division B Q2 baseline is £580k. A 15% reduction means keeping 85% of costs: 580 × 0.85 = 493. Thus, maximum allowed cost is £493,000."
+    correctAnswer: "C",
+    explanation: "h_f = f (L/D) (V²/2g) = 0.02 × (50/0.1) × (2.0² / (2 × 9.81)) = 2.04 m. Note that the Darcy friction factor is four times the Fanning friction factor."
   },
   {
     id: "q3",
-    topic: "Gross Profit Margin Target",
-    text: "A hardware manufacturing run costs £45 per unit to build. If the sales department must maintain a strict Gross Profit Margin of exactly 40% based on the final sales price, what target wholesale selling price must be set for each unit?",
+    topic: "Reynolds Number & Laminar Pipe Flow",
+    text: "Oil (ρ = 900 kg/m³, μ = 0.09 Pa·s) flows at a mean velocity of 1.5 m/s through a 50 mm diameter horizontal pipe. Assuming fully developed flow, what is the pressure drop over a 20 m length?",
     options: [
-      { val: "A", label: "£63.00" },
-      { val: "B", label: "£75.00" },
-      { val: "C", label: "£112.50" },
-      { val: "D", label: "£54.00" }
+      { val: "A", label: "8.6 kPa" },
+      { val: "B", label: "17.3 kPa" },
+      { val: "C", label: "69.1 kPa" },
+      { val: "D", label: "34.6 kPa" }
     ],
-    correctAnswer: "B",
-    explanation: "Profit margin is based on selling price, not cost price. Formula: Selling Price = Cost / (1 - Margin Rate). SP = 45 / (1 - 0.40) = 45 / 0.60 = £75.00."
+    correctAnswer: "D",
+    explanation: "Re = ρVD/μ = (900 × 1.5 × 0.05) / 0.09 = 750, so the flow is laminar. Hagen-Poiseuille: Δp = 32μVL/D² = (32 × 0.09 × 1.5 × 20) / 0.05² = 34,560 Pa ≈ 34.6 kPa."
   },
   {
     id: "q4",
-    topic: "Compound Allocation Shift",
-    text: "An investment fund manages £8,000,000 split across Tech (45%), Energy (35%), and Cash (20%). If the Tech portfolio grows by 20%, the Energy portfolio drops by 10%, and the Cash asset value stays flat, what is the new total value of the investment fund?",
+    topic: "Linear Momentum",
+    text: "A horizontal water jet (ρ = 1000 kg/m³) of 50 mm diameter travelling at 20 m/s strikes a stationary, smooth curved vane that turns the flow through 120°. Neglecting friction and gravity, what is the magnitude of the force on the vane in the direction of the incoming jet?",
     options: [
-      { val: "A", label: "£8,440,000" },
-      { val: "B", label: "£8,800,000" },
-      { val: "C", label: "£8,320,000" },
-      { val: "D", label: "£8,640,000" }
+      { val: "A", label: "1178 N" },
+      { val: "B", label: "785 N" },
+      { val: "C", label: "393 N" },
+      { val: "D", label: "680 N" }
     ],
     correctAnswer: "A",
-    explanation: "Initial splits: Tech = £3.6M, Energy = £2.8M, Cash = £1.6M. Tech shifts: 3.6 × 1.20 = £4.32M. Energy shifts: 2.8 × 0.90 = £2.52M. Total value: 4.32M + 2.52M + 1.6M = £8.44M."
+    explanation: "Mass flow rate: ṁ = ρAV = 1000 × (π × 0.05²/4) × 20 = 39.27 kg/s. Momentum in the jet direction: F = ṁV(1 - cos 120°) = 39.27 × 20 × 1.5 = 1178 N."
   },
   {
     id: "q5",
-    topic: "Compound Weight Average",
-    text: "A supply company buys raw material in three separate production batches: 200kg at £4.50/kg, 500kg at £4.00/kg, and 300kg at £5.20/kg. What is the true weighted average cost per kilogram across the total stock profile?",
+    topic: "Steady Flow Energy Equation & Pump Power",
+    text: "A pump delivers 0.05 m³/s of water (ρ = 1000 kg/m³) between two large open reservoirs with a 20 m difference in surface level. Total pipe head losses are 5 m and the pump efficiency is 75%. What shaft power is required? (g = 9.81 m/s²)",
     options: [
-      { val: "A", label: "£4.57/kg" },
-      { val: "B", label: "£4.46/kg" },
-      { val: "C", label: "£4.50/kg" },
-      { val: "D", label: "£4.38/kg" }
+      { val: "A", label: "9.20 kW" },
+      { val: "B", label: "12.3 kW" },
+      { val: "C", label: "16.4 kW" },
+      { val: "D", label: "13.1 kW" }
     ],
-    correctAnswer: "B",
-    explanation: "Total spend calculation: (200 × 4.5) + (500 × 4) + (300 × 5.2) = 900 + 2000 + 1560 = £4,460. Total mass: 200 + 500 + 300 = 1,000kg. Weighted Average: 4,460 / 1,000 = £4.46/kg."
+    correctAnswer: "C",
+    explanation: "Pump head: H = 20 + 5 = 25 m. Shaft power: P = ρgQH/η = (1000 × 9.81 × 0.05 × 25) / 0.75 = 16,350 W ≈ 16.4 kW."
   }
 ];
