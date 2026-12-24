@@ -3,13 +3,15 @@
 import { useCallback, useEffect, useState } from 'react';
 import { generateTestQuestions, testsRepository, TestQuestion } from './testsRepository';
 
+const TEST_TIME = 2400
+
 export default function AdvancedNumericalAssessment() {
     // Test Selection State
     const [activeTestKey, setActiveTestKey] = useState<string>('test1');
     const [questions, setQuestions] = useState<TestQuestion[]>(testsRepository.test1);
 
     // Core Evaluation States
-    const [timeLeft, setTimeLeft] = useState<number>(2400); // 
+    const [timeLeft, setTimeLeft] = useState<number>(TEST_TIME); // 
     const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
     const [timeExpired, setTimeExpired] = useState<boolean>(false);
     const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -22,7 +24,7 @@ export default function AdvancedNumericalAssessment() {
         setAnswers({});
         setIsSubmitted(false);
         setTimeExpired(false);
-        setTimeLeft(600);
+        setTimeLeft(TEST_TIME);
         setScore(0);
     };
 
